@@ -1,0 +1,24 @@
+name: RobotOps integration
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build
+      - name: Check service and dashboard
+        shell: bash
+        run: |
+          curl -fsS --retry 20 --retry-all-errors http://localhost:8000/healthz
+          curl -fsS http://localhost:8000/ | grep -q '운반 작업 결과'
+          curl -fsS 'http://localhost:8000/api/summary?robot=R1' |
+            python -c 'import json,sys; assert json.load(sys.stdin)=={"total":5,"successes":4}'
+      - if: failure()
+        run: docker compose logs
+      - if: always()
+        run: docker compose down

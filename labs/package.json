@@ -1,0 +1,1 @@
+{"name":"ch3-robot-lab","private":true,"type":"module","scripts":{"web":"next dev -H 127.0.0.1","gateway":"node gateway/server.js","desktop":"electron desktop/main.cjs","ops":"node ops/report.js"},"dependencies":{"next":"16","react":"19","react-dom":"19","three":"0.187","ws":"8","electron":"45"}}

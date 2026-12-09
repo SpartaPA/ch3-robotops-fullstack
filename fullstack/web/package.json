@@ -1,0 +1,1 @@
+{"name":"robotops-console","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build --webpack"},"dependencies":{"next":"16","react":"19","react-dom":"19"}}

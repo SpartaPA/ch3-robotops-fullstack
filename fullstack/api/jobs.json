@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T01",
+    "robot": "R1",
+    "result": "ok",
+    "ms": 100,
+    "cost": 2,
+    "reason": null
+  },
+  {
+    "id": "T02",
+    "robot": "R2",
+    "result": "ok",
+    "ms": 200,
+    "cost": 2,
+    "reason": null
+  },
+  {
+    "id": "T03",
+    "robot": "R1",
+    "result": "ok",
+    "ms": 300,
+    "cost": 2,
+    "reason": null
+  },
+  {
+    "id": "T04",
+    "robot": "R2",
+    "result": "ok",
+    "ms": 400,
+    "cost": 2,
+    "reason": null
+  },
+  {
+    "id": "T05",
+    "robot": "R1",
+    "result": "ok",
+    "ms": 500,
+    "cost": 2,
+    "reason": null
+  },
+  {
+    "id": "T06",
+    "robot": "R2",
+    "result": "ok",
+    "ms": 600,
+    "cost": 2,
+    "reason": null
+  },
+  {
+    "id": "T07",
+    "robot": "R1",
+    "result": "ok",
+    "ms": 700,
+    "cost": 2,
+    "reason": null
+  },
+  {
+    "id": "T08",
+    "robot": "R2",
+    "result": "ok",
+    "ms": 800,
+    "cost": 2,
+    "reason": null
+  },
+  {
+    "id": "T09",
+    "robot": "R1",
+    "result": "failed",
+    "ms": 900,
+    "cost": 2,
+    "reason": "timeout"
+  },
+  {
+    "id": "T10",
+    "robot": "R2",
+    "result": "failed",
+    "ms": 1000,
+    "cost": 2,
+    "reason": "blocked"
+  }
+]
