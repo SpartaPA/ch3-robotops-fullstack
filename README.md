@@ -10,7 +10,7 @@
 | [02강 프런트엔드 개발](lessons/notion/lecture-02.md) | 8–19쪽 | 로컬 상태 화면과 좌표 슬라이더 |
 | [03강 백엔드 개발](lessons/notion/lecture-03.md) | 20–29쪽 | 집계 응답 3개와 상태 메시지 계약 |
 | [04강 관제 시스템 통합](lessons/notion/lecture-04.md) | 30–55쪽 | 좌표·끊김·집계 인수 시험 기록 |
-| [05강 RobotOps 운영 분석](lessons/notion/lecture-05.md) | 56–72쪽 | 운영 지표표와 복구 사건 기록 |
+| [05강 RobotOps 운영 분석](lessons/notion/lecture-05.md) | 56–72쪽 | 운영 지표 요약표와 복구 사건 기록 |
 | [06강 컨테이너와 클라우드 배포](lessons/notion/lecture-06.md) | 73–83쪽 | 검사·배포·되돌림 커밋 기록 |
 
 부록은 84쪽부터 시작합니다. 아래 실행 예제는 통합 실습용입니다. 2강은 labs의 /practice와 /scene, 3강은 API의 /docs만 엽니다.

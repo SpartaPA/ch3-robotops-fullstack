@@ -29,7 +29,7 @@
 
 Uvicorn은 포트에서 HTTP 요청을 받아 앱에 전달합니다. FastAPI는 경로와 메서드에 맞는 함수를 호출하고 반환값을 JSON으로 직렬화합니다. 학생이 만든 프런트엔드를 끈 상태에서 API를 검사하세요. HTTP 200만으로는 집계가 옳은지 알 수 없으므로 응답 본문까지 대조합니다.
 
-- **준비**　저장소 루트에서 가상환경을 활성화하고 fullstack/api/requirements.txt를 설치합니다.
+- **준비**　저장소 루트에서 가상환경을 활성화하고 requirements.txt에 지정된 패키지를 설치합니다.
 - **실행**　uvicorn fullstack.api.main:app --reload 후 localhost:8000/docs를 엽니다.
 - **통과 기준**　Swagger에서 robot을 빈 값, R1, R9로 바꿔 총 작업 수 10, 5, 0을 재현합니다.
 

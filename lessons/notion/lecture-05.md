@@ -43,7 +43,7 @@ T09가 재배정 후 완료됐습니다. 처음 계산한 작업 성공률 80%�
 
 ## 관련 자료
 
-**강의 범위**　통합 PPT 56–72쪽　·　**제출물**　운영 지표표와 복구 사건 기록
+**강의 범위**　통합 PPT 56–72쪽　·　**제출물**　운영 지표 요약표와 복구 사건 기록
 
 [통합 PPT 열기](https://github.com/SpartaPA/ch3-robotops-fullstack/blob/main/lessons/CH3_Digital_Twin_RobotOps.pptx)
 

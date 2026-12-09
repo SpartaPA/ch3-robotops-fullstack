@@ -18,7 +18,7 @@ R1과 R2는 모두 다섯 건 중 네 건을 완료했습니다. 선택을 바�
 이 페이지는 세 집계값을 자바스크립트 객체에 보관합니다. select 이벤트가 선택 문자열을 바꾸면 React가 다음 UI를 계산하고 DOM을 갱신합니다. 두 로봇의 숫자가 같아도 이름은 달라집니다. Network에서 api/summary로 필터링하여 화면 반응과 HTTP 요청이 독립적인 현상임을 확인하세요.
 
 - **실행**　저장소의 labs에서 npm install 후 npm run web을 실행합니다.
-- **관찰**　http://127.0.0.1:3000/practice에서 전체 → R1 → R2를 선택합니다.
+- **관찰**　/practice 페이지를 열고 전체 → R1 → R2 순서로 선택합니다.
 - **통과 기준**　화면이 전체 8/10 → R1 4/5 → R2 4/5로 바뀝니다. 선택에 따른 API 요청은 0건입니다.
 
 ![Chrome 개발자 도구 | 화면 요소와 Elements의 노드를 대조하세요.](https://raw.githubusercontent.com/SpartaPA/ch3-robotops-fullstack/main/lessons/notion/dom.png)
@@ -43,7 +43,7 @@ Three.js는 장면, 카메라, 재질과 렌더러를 객체로 다루는 라이
 
 - **장면**　Mesh는 기하 형상과 재질을 묶습니다. Scene에 Mesh를 추가합니다.
 - **실행**　같은 개발 서버의 /scene에서 슬라이더를 −2m에서 +2m로 옮깁니다.
-- **통과 기준**　카메라와 격자는 고정되고 상자만 이동합니다. 좌표의 입력은 슬라이더 하나입니다.
+- **통과 기준**　카메라와 격자는 고정되고 상자만 이동합니다. 이 실습에서는 슬라이더로 x좌표만 바꿉니다.
 
 ![/scene 실행 화면 | 슬라이더를 옮겨 상자의 x좌표만 바꾸세요.](https://raw.githubusercontent.com/SpartaPA/ch3-robotops-fullstack/main/lessons/notion/frontend-scene.png)
 

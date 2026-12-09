@@ -19,7 +19,7 @@
 
 - **질문**　R1이 지정 구역을 벗어났는지 판단합니다.
 - **상태**　대상 ID, 위치, 기준 좌표계, 관측 시각을 정의합니다.
-- **검증**　실측 위치와 모델 위치를 같은 시각·좌표계에서 비교합니다.
+- **검증**　실측 위치와 모델 위치를 같은 시각과 좌표계에서 비교합니다.
 
 ![BMW 가상 공장 | 같은 축척에서 설비와 차체가 공유하는 공간을 찾아보세요.](https://raw.githubusercontent.com/SpartaPA/ch3-robotops-fullstack/main/lessons/notion/factory.png)
 
