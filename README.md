@@ -1,8 +1,19 @@
 # CH3 로봇 관제 풀스택 실습
 
-[디지털 트윈 PPT](lessons/CH3_04_Digital_Twin_실습.pptx) · [RobotOps PPT](lessons/CH3_05_RobotOps_실습.pptx)
+[통합 강의 PPT 다운로드](https://github.com/SpartaPA/ch3-robotops-fullstack/raw/refs/heads/main/lessons/CH3_Digital_Twin_RobotOps.pptx)
 
-두 교안 뒤의 공통 풀스택 단원은 같은 실습입니다. 먼저 labs에서 로봇 상태·좌표·작업 사건을 익히고, fullstack에서 작업 집계 API를 웹과 클라우드에 연결합니다.
+모듈 ④는 1–4강, 모듈 ⑤는 5–6강입니다. 프런트엔드와 백엔드를 각각 검증한 뒤 4강에서 처음 연결합니다.
+
+| 강의 | PPT | 결과물 |
+|---|---|---|
+| [01강 디지털 트윈 모델링](lessons/notion/lecture-01.md) | 2–7쪽 | 자산 상태 명세와 위치 오차 계산 |
+| [02강 프런트엔드 개발](lessons/notion/lecture-02.md) | 8–19쪽 | 로컬 상태 화면과 좌표 슬라이더 |
+| [03강 백엔드 개발](lessons/notion/lecture-03.md) | 20–29쪽 | 집계 응답 3개와 상태 메시지 계약 |
+| [04강 관제 시스템 통합](lessons/notion/lecture-04.md) | 30–55쪽 | 좌표·끊김·집계 인수 시험 기록 |
+| [05강 RobotOps 운영 분석](lessons/notion/lecture-05.md) | 56–72쪽 | 운영 지표표와 복구 사건 기록 |
+| [06강 컨테이너와 클라우드 배포](lessons/notion/lecture-06.md) | 73–83쪽 | 검사·배포·되돌림 커밋 기록 |
+
+부록은 84쪽부터 시작합니다. 아래 실행 예제는 통합 실습용입니다. 2강은 labs의 /practice와 /scene, 3강은 API의 /docs만 엽니다.
 
 | 경로 | 수업 활동 |
 | --- | --- |
