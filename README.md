@@ -6,14 +6,14 @@
 
 | 강의 | PPT | 결과물 |
 |---|---|---|
-| [01강 디지털 트윈 모델링](lessons/notion/lecture-01.md) | 2–7쪽 | 자산 상태 명세와 위치 오차 계산 |
-| [02강 프런트엔드 개발](lessons/notion/lecture-02.md) | 8–19쪽 | 로컬 상태 화면과 좌표 슬라이더 |
-| [03강 백엔드 개발](lessons/notion/lecture-03.md) | 20–29쪽 | 집계 응답 3개와 상태 메시지 계약 |
-| [04강 관제 시스템 통합](lessons/notion/lecture-04.md) | 30–55쪽 | 좌표·끊김·집계 인수 시험 기록 |
-| [05강 RobotOps 운영 분석](lessons/notion/lecture-05.md) | 56–72쪽 | 운영 지표 요약표와 복구 사건 기록 |
-| [06강 컨테이너와 클라우드 배포](lessons/notion/lecture-06.md) | 73–83쪽 | 검사·배포·되돌림 커밋 기록 |
+| [01강 디지털 트윈 모델링](lessons/notion/lecture-01.md) | 2–11쪽 | 자산 상태 명세와 위치 오차 계산 |
+| [02강 프런트엔드 개발](lessons/notion/lecture-02.md) | 12–27쪽 | 로컬 상태 화면과 좌표 슬라이더 |
+| [03강 백엔드 개발](lessons/notion/lecture-03.md) | 28–41쪽 | 집계 응답 3개와 상태 메시지 계약 |
+| [04강 관제 시스템 통합](lessons/notion/lecture-04.md) | 42–71쪽 | 좌표·끊김·집계 인수 시험 기록 |
+| [05강 RobotOps 운영 분석](lessons/notion/lecture-05.md) | 72–92쪽 | 운영 지표 요약표와 복구 사건 기록 |
+| [06강 컨테이너와 클라우드 배포](lessons/notion/lecture-06.md) | 93–107쪽 | 검사·배포·되돌림 커밋 기록 |
 
-부록은 84쪽부터 시작합니다. 아래 실행 예제는 통합 실습용입니다. 2강은 labs의 /practice와 /scene, 3강은 API의 /docs만 엽니다.
+부록은 108쪽부터 시작합니다. 아래 실행 예제는 통합 실습용입니다. 2강은 labs의 /practice와 /scene, 3강은 API의 /docs만 엽니다.
 
 | 경로 | 수업 활동 |
 | --- | --- |
@@ -59,3 +59,5 @@ NEXT_PUBLIC_API_ORIGIN=http://localhost:8000 npm run dev
 5. 되돌림 PR을 병합해 복구하고 실습 서비스는 정리합니다.
 
 사진 및 영상의 출처는 각 교안의 사례 장표에 있습니다. [Render Blueprint 명세](https://render.com/docs/blueprint-spec) · [GitHub Actions](https://docs.github.com/actions)
+
+[강의별 핵심 단어집](lessons/notion/glossary.md)
