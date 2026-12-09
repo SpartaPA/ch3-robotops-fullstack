@@ -43,7 +43,7 @@ NEXT_PUBLIC_API_ORIGIN=http://localhost:8000 npm run dev
 
 1. 저장소를 포크하고 GitHub Actions를 활성화합니다.
 2. Render의 New → Blueprint에서 포크의 main을 선택합니다. 서비스명·요금제를 확인하고 적용합니다.
-3. 브랜치를 만들어 UI 제목을 바꾸고 PR을 엽니다. Actions가 컨테이너 빌드, 정적 HTML, R1 집계 결과를 확인합니다.
+3. 브랜치를 만들어 화면 제목 ‘운반 작업 결과’ 끝에 (v2)를 붙이고 PR을 엽니다. CI가 기존 제목 문구를 찾으므로 이 부분은 유지합니다. Actions가 컨테이너 빌드, 정적 HTML, R1 집계 결과를 확인합니다.
 4. 병합 후 main의 검사가 통과하면 Render가 배포합니다. Render와 GitHub의 SHA가 같은지, 서비스 URL에서 제목과 집계가 보이는지 확인합니다.
 5. 되돌림 PR을 병합해 복구하고 실습 서비스는 정리합니다.
 
